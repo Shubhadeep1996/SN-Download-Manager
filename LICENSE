@@ -1,0 +1,221 @@
+SNDM Download Manager
+Copyright (c) 2026 Shubhadeep Naskar
+https://www.shubhadeepnaskar.com
+
+SNDM LICENCE, version 2.1
+=========================
+
+Read this before use:
+You may use SNDM and share it unchanged. The source code of SNDM is not
+available, and you may not change SNDM, take it apart, or use the SNDM name,
+logo or artwork for anything else.
+
+
+1. WHAT THIS LICENCE COVERS
+---------------------------
+
+"The Software" means SNDM as the copyright holder distributes it: the
+programs and libraries, the browser extension, the translations, the
+documentation, the icons, the logo and every other file in a distribution
+that was written or drawn by the copyright holder.
+
+SNDM's source code is not part of any distribution and is not available. This
+licence gives no right to it, to see it, or to have it, and no one is owed it.
+
+This licence does NOT cover the third-party libraries SNDM is built against.
+Those are separately licensed by their own authors, they keep their own terms,
+and where their terms differ from these, theirs prevail for their own code.
+They are listed in THIRD-PARTY-NOTICES.md, which is part of this distribution
+and must travel with it. Section 6 is not optional reading.
+
+
+2. WHAT YOU MAY DO
+------------------
+
+a. Run the Software, for any purpose, on any number of machines, privately or
+   commercially, with no fee and no registration.
+
+b. Copy the Software and give those copies to other people, provided every copy
+   is complete and unaltered - exactly as the copyright holder released it -
+   and carries this LICENCE file, the THIRD-PARTY-NOTICES.md file, and the
+   author's name and website.
+
+c. Keep copies of it for yourself: backups, archives, the installer you
+   downloaded.
+
+
+3. WHAT YOU MAY NOT DO
+----------------------
+
+a. Change the Software, or distribute a changed copy. Any public copy, upload,
+   mirror, package, installer or binary you hand to another person must be one
+   the copyright holder released, unchanged, and must behave as the author
+   released it. If you believe something should change, tell the author.
+
+b. Take it apart. You may not reverse engineer, decompile or disassemble the
+   Software, or try to recover the source code, except as far as the law that
+   applies to you allows it in spite of this limitation, and except as
+   section 6 allows for the third-party libraries.
+
+c. Remove, obscure or alter the attribution: the author's name, the website,
+   this licence, the copyright notices, the version and authorship information
+   in the About dialog, or the metadata compiled into the executables.
+
+d. Rebrand it. The name "SNDM", the name "SNDM Download Manager", the SNDM logo
+   and the icon set are the author's marks and artwork. You may use them to
+   refer to this software; you may not use them for your own software, product,
+   service or organisation, nor in a way that suggests the author endorses you.
+
+e. Reuse the artwork separately. The icons and the logo are original works
+   drawn by the author. They are licensed for use AS PART OF SNDM only, and not
+   as a stock icon set, a template, a font, or the identity of anything else.
+
+f. Sell the Software. You may not charge a fee for SNDM itself, sell it as a
+   product, bundle it into something you sell, or place it behind a paywall,
+   subscription, advertisement wall or "download accelerator" landing page. You
+   may recover the actual cost of a physical medium if you ship one.
+
+g. Misrepresent the origin of the Software - claim authorship, present it as
+   your own work, or distribute it as though it came from someone else.
+
+h. Use it to break the law, or to circumvent technical protection measures.
+   SNDM downloads what the user has the right to download; that judgement is
+   the user's and the responsibility is the user's.
+
+
+4. IF YOU WANT TO DO SOMETHING THIS LICENCE DOES NOT ALLOW
+----------------------------------------------------------
+
+Permission beyond this licence - a redistribution with changes, a commercial
+arrangement, use of the artwork elsewhere - can be granted in writing by the
+copyright holder, and is not granted any other way. Silence is not
+permission.
+
+
+5. VIOLATIONS
+-------------
+
+a. What counts as one. Distributing a changed copy; taking the Software apart
+   beyond what 3(b) allows; stripping or altering attribution; rebranding;
+   selling; reusing the artwork outside SNDM; sublicensing the Software under
+   different terms; or removing this file from a distribution.
+
+b. What happens. The rights granted in section 2 end automatically and
+   immediately for anyone who breaches this licence. Any copies you have
+   distributed in breach must be withdrawn from distribution as soon as you
+   become aware, and no further copies may be distributed.
+
+c. Getting them back. Rights are reinstated if the breach is corrected and the
+   copyright holder is notified, provided the correction happens within thirty
+   days of the breach becoming known to you. A second breach of the same kind
+   requires the copyright holder's written reinstatement.
+
+d. What is NOT a violation. Reporting a bug. Packaging the Software unchanged
+   for a distribution channel. Exercising a right that section 6 or the law
+   gives you whatever this licence says. Being wrong about something in good
+   faith and fixing it when told.
+
+
+6. THIRD-PARTY COMPONENTS, AND WHAT THEY REQUIRE OF YOU
+-------------------------------------------------------
+
+SNDM is built against libraries written by other people. Two facts follow from
+that and neither is optional:
+
+a. Their licences prevail over this one for their own code. Where a component's
+   licence grants a recipient rights that section 3 would otherwise withhold -
+   including the right to modify that component, to relink the program against
+   a modified copy of it, and to reverse engineer the program as far as needed
+   to debug such a modification - that grant stands, and section 3 does not
+   restrict it. Section 3 restricts the author's own work, not theirs, and it
+   gives no right to SNDM's own source code.
+
+b. Some of those licences place obligations on whoever distributes a BINARY.
+   The Qt libraries SNDM links are used under the GNU LGPL version 3, which
+   requires that a recipient of a binary be able to replace those libraries
+   with their own build and relink; SNDM therefore links them dynamically and
+   ships them as separate files, and the LGPL text and Qt's own corresponding
+   source (Qt's, not SNDM's) must accompany any binary distribution or be
+   offered with it.
+
+   More seriously: SNDM can optionally be built with a second PDF backend that
+   links MuPDF and jbig2dec, which are licensed under the GNU AFFERO GPL
+   version 3. The AGPL's terms extend to the whole of any combined work
+   distributed as a binary: they would require that work's whole source to be
+   offered to every recipient, with the right to modify and redistribute it -
+   which is the opposite of section 1 and section 3(a).
+
+   THEREFORE: no binary of SNDM may be distributed under this licence while
+   MuPDF or jbig2dec is linked into it. SNDM's own releases do not link them:
+   that backend is switched off by default (the SNDM_WITH_MUPDF build option)
+   and SNDM uses a PDF engine written by the author instead, as
+   THIRD-PARTY-NOTICES.md records.
+   This paragraph stays so that nobody, including the author, switches that
+   backend on for a release without knowing what it would cost.
+
+
+7. NO WARRANTY
+--------------
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, TITLE AND NON-INFRINGEMENT.
+
+SNDM writes files to your disk, opens network connections, and can be pointed
+at anything. It is offered in the hope that it is useful and with no promise
+that it is correct.
+
+
+8. LIMITATION OF LIABILITY
+--------------------------
+
+IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR
+OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE, INCLUDING WITHOUT LIMITATION LOST DATA, LOST PROFITS, OR BUSINESS
+INTERRUPTION, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+BLOCKS BY WEBSITES ARE THE USER'S RISK. Websites and streaming services,
+YouTube among them, may refuse, slow, limit or stop downloads, and may block,
+restrict or suspend the IP address, network or account used to reach them. This
+can happen with any download manager, free or paid, and with SNDM whether or
+not SNDM is at fault. The ways SNDM reaches a site's media can stop working at
+any time when the site changes. Any such block, restriction, suspension or loss
+of access, and complying with the terms of every site used, is the user's own
+risk and responsibility. It is NOT the responsibility of the copyright holder,
+the author or the maker of SNDM, who is not liable for it and makes no promise
+that any site will stay downloadable.
+
+
+9. GENERAL
+----------
+
+a. Severability. If any provision of this licence is held unenforceable, the
+   rest remains in force, and the unenforceable provision is limited to the
+   minimum extent necessary to make it enforceable.
+
+b. No waiver. A failure to enforce a term is not a waiver of it.
+
+c. Governing law. This licence is governed by the laws of India, without regard
+   to conflict-of-law rules. Nothing here removes a consumer right that the law
+   of your own country gives you and does not allow to be waived.
+
+d. Versions. The copyright holder may publish revised versions of this licence.
+   A copy you already have stays under the version it came with.
+
+
+NOTE ON WHAT THIS LICENCE IS NOT
+--------------------------------
+
+SNDM's source code is not published, and this licence does not permit changing
+SNDM or distributing changed copies. That is a deliberate choice by the author.
+The practical consequence is that Linux distributions, Flathub, the AUR and
+similar channels that build from source will decline to package SNDM. The
+unchanged application may still be copied, shared and mirrored freely, as
+section 2 allows.
+
+Attribution to include when you redistribute:
+
+    SNDM Download Manager - Created by Shubhadeep Naskar
+    https://www.shubhadeepnaskar.com
+    Copyright (c) 2026 Shubhadeep Naskar. All rights reserved.
