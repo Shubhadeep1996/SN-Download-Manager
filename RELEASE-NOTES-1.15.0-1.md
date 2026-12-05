@@ -56,7 +56,7 @@ This is SNDM's first public release: 1.15.0 and a bug fix after it,
 
 ## Browser extension
 
-This release carries the browser extension **0.4.0**, which auto-catch and the
+This release carries the browser extension **0.4.1**, which auto-catch and the
 site lists need. It is in SNDM's installation folder as
 `Extension\Chromium\SNDM-Extension.zip`, for Microsoft Edge, Google Chrome and
 Brave. How to add it to your browser is in the repository's README, under
